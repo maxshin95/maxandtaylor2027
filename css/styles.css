@@ -357,3 +357,56 @@ fieldset.choice{ border:0; padding:0; min-width:0; }
 .peek{ padding-top:clamp(3rem,7vw,5rem); padding-bottom:clamp(3rem,7vw,5rem); }
 .peek .prose-wide{ margin-bottom:1.6rem; }
 .hero-date .hero-venue{ display:inline-block; font-size:.82em; color:var(--olive-deep); margin-top:.15em; }
+
+/* ————— stay page ————— */
+.stay-head{ padding-bottom:0; }
+.stay-date{
+  font-family:var(--display); font-style:italic; font-size:clamp(1.1rem,2.4vw,1.4rem);
+  color:var(--olive); margin-top:-0.6rem; margin-bottom:1.6rem;
+}
+.stay-date .dot{ color:var(--berry); padding:0 .3em; font-style:normal; }
+.stay-rule{
+  border:none; border-top:1px solid var(--rose-deep); opacity:.6;
+  width:110px; margin:0 auto 2rem;
+}
+.stay-hotels{ padding-top:clamp(2.5rem,6vw,4rem); }
+.hotel-grid{
+  display:grid; grid-template-columns:repeat(2,1fr);
+  gap:clamp(1.4rem,3.5vw,2.6rem); align-items:start;
+}
+.hotel-card{
+  background:var(--cream); border:1px solid var(--hairline); border-top:4px solid var(--olive);
+  border-radius:12px; padding:clamp(1.6rem,3.5vw,2.4rem);
+  box-shadow:0 30px 60px -40px rgba(46,53,32,.35);
+}
+.hotel-card h3{
+  font-family:var(--display); font-weight:600; font-size:clamp(1.45rem,3vw,1.9rem);
+  line-height:1.2; color:var(--ink); margin-bottom:1rem;
+}
+.hotel-card .rate{ margin-bottom:1.1rem; }
+.hotel-card .price{
+  font-family:var(--display); font-weight:500; font-size:2rem; color:var(--berry);
+}
+.hotel-card .rate-note{
+  font-family:var(--body); font-style:italic; font-size:.98rem; color:var(--olive-deep);
+}
+.hotel-desc{ font-size:1.02rem; margin-bottom:1.4rem; }
+.hotel-facts{ border-top:1px solid var(--hairline); margin-bottom:1.5rem; }
+.hotel-facts > div{
+  display:grid; grid-template-columns:7.2rem 1fr; gap:.8rem;
+  padding:.55rem 0; border-bottom:1px solid var(--hairline);
+}
+.hotel-facts dt{
+  font-size:.7rem; letter-spacing:.22em; text-transform:uppercase;
+  color:var(--olive); font-weight:500; padding-top:.2rem;
+}
+.hotel-facts dd{ font-size:.98rem; }
+.hotel-cta{ text-align:center; margin-top:1.6rem; }
+.stay-note{ margin-top:clamp(2.4rem,5vw,3.4rem); }
+.stay-note p{ margin:0; }
+@media (max-width: 820px){
+  .hotel-grid{ grid-template-columns:1fr; }
+}
+@media (max-width: 420px){
+  .hotel-facts > div{ grid-template-columns:1fr; gap:.1rem; }
+}
