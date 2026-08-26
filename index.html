@@ -27,6 +27,7 @@
     <a href="#address">Your address</a>
     <a href="#travel">Travel</a>
     <a href="/stay/">Stay</a>
+    <a href="#photos">Photos</a>
   </nav>
 </header>
 
@@ -139,12 +140,35 @@
   </div>
 </section>
 
+<section class="section photos" id="photos">
+  <div class="wide">
+    <p class="kicker center reveal">Photos</p>
+    <h2 class="center reveal">The two of us</h2>
+    <div class="gallery" id="gallery">
+      <button class="ph" aria-label="View photo 1"><img src="/img/p133-sm.jpg" srcset="/img/p133-sm.jpg 427w, /img/p133-md.jpg 733w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/p133-lg.jpg" width="733" height="1100" alt="Walking together along a tree-lined square" loading="lazy" decoding="async"></button>
+      <button class="ph" aria-label="View photo 2"><img src="/img/p105-sm.jpg" srcset="/img/p105-sm.jpg 427w, /img/p105-md.jpg 733w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/p105-lg.jpg" width="733" height="1100" alt="A kiss beneath an archway of trumpet vine" loading="lazy" decoding="async"></button>
+      <button class="ph" aria-label="View photo 3"><img src="/img/pbase-sm.jpg" srcset="/img/pbase-sm.jpg 427w, /img/pbase-md.jpg 733w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/pbase-lg.jpg" width="733" height="1100" alt="A picnic on the lawn with a basket and champagne" loading="lazy" decoding="async"></button>
+      <button class="ph" aria-label="View photo 4"><img src="/img/p106-sm.jpg" srcset="/img/p106-sm.jpg 427w, /img/p106-md.jpg 733w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/p106-lg.jpg" width="733" height="1100" alt="An embrace beside a white cottage with flower boxes" loading="lazy" decoding="async"></button>
+      <button class="ph" aria-label="View photo 5"><img src="/img/p38-sm.jpg" srcset="/img/p38-sm.jpg 427w, /img/p38-md.jpg 733w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/p38-lg.jpg" width="733" height="1100" alt="Crossing a golden-lit city street" loading="lazy" decoding="async"></button>
+      <button class="ph" aria-label="View photo 6"><img src="/img/p6-sm.jpg" srcset="/img/p6-sm.jpg 457w, /img/p6-md.jpg 786w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 44vw, 29vw" data-full="/img/p6-lg.jpg" width="786" height="1100" alt="A champagne toast over the picnic blanket" loading="lazy" decoding="async"></button>
+    </div>
+    <p class="credit center">Engagement photos by Chloe Dawson Photography</p>
+  </div>
+</section>
+
 </main>
 
 <footer class="footer">
   <p class="foot-monogram">T <em>&amp;</em> M</p>
   <p>May 29, 2027 &middot; The Willows &middot; Villanova, Pennsylvania</p>
 </footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous photo">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-next" id="lbNext" aria-label="Next photo">&#8250;</button>
+</dialog>
 
 <script src="/js/main.js" defer></script>
 <script src="/js/address.js" defer></script>
