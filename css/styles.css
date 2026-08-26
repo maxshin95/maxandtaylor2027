@@ -221,6 +221,7 @@ h2 em{ font-style:italic; color:var(--olive); }
   columns:3; column-gap:1.1rem;
   margin-top:clamp(2rem,5vw,3rem);
 }
+.gallery + .gallery{ margin-top:0; }
 .ph{
   display:block; width:100%; margin-bottom:1.1rem;
   border:none; padding:0; background:none; cursor:pointer;
